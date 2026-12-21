@@ -7,15 +7,17 @@
 <meta name="description" content="Portfolio of Shreyas V — developer focused on practical systems, AI tools, and secure applications.">
 
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f4f7f4">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 
 <body>
 
-<canvas id="matrix"></canvas>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="container">
-
+<header class="masthead">
+<div class="bar">
+<a class="brand" href="./" aria-label="Shreyas V home"><span aria-hidden="true">SV</span> Shreyas V</a>
 <nav class="top-nav" aria-label="Primary">
 <a href="#about">About</a>
 <a href="#overview">Overview</a>
@@ -24,16 +26,18 @@
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
+</div>
+<div class="reading-progress" aria-hidden="true"></div>
+</header>
+
+<div class="container">
+<main id="main">
 
 <div class="hero-shell">
 
-<div class="terminal" aria-label="Introductory status text">
-<p id="typing"></p>
-</div>
-
 <header>
 <p class="eyebrow">Portfolio / AI / Cybersecurity</p>
-<h1>SHREYAS V</h1>
+<h1>Shreyas V</h1>
 <p class="tag">Developer at MyUVCE building useful systems, secure applications, and AI-powered tools.</p>
 
 <div class="status-row">
@@ -84,7 +88,7 @@ Focused on building real-world systems, AI tools, and secure applications.
 </section>
 
 <section class="panel impact" id="impact">
-<h2>Experience & Impact</h2>
+<h2>Experience &amp; Impact</h2>
 <div class="impact-grid">
 <div class="impact-card">
 <p class="impact-value">Core Developer</p>
@@ -127,7 +131,7 @@ Focused on building real-world systems, AI tools, and secure applications.
 <div class="card">Python / C / C++</div>
 <div class="card">HTML / CSS / SQL</div>
 <div class="card">React + Supabase</div>
-<div class="card">AI Tools & Automation</div>
+<div class="card">AI Tools &amp; Automation</div>
 <div class="card">Cybersecurity</div>
 <div class="card">System Building</div>
 </div>
@@ -135,6 +139,7 @@ Focused on building real-world systems, AI tools, and secure applications.
 
 <section class="panel projects" id="projects">
 <h2>Projects</h2>
+<div class="projects-grid">
 
 <div class="project-card">
 <h3>Hospital Management System</h3>
@@ -155,9 +160,10 @@ Focused on building real-world systems, AI tools, and secure applications.
 </div>
 
 <div class="project-card">
-<h3>AI Tools & Experiments</h3>
+<h3>AI Tools &amp; Experiments</h3>
 <p class="project-meta">Automation · AI Workflows</p>
 <p>Designed automation tools and AI-based productivity systems focused on practical use.</p>
+</div>
 </div>
 
 </section>
@@ -168,14 +174,15 @@ Focused on building real-world systems, AI tools, and secure applications.
 <div class="socials">
 <a href="https://linktr.ee/ishreyasv" target="_blank" rel="noreferrer">🌐 All Links (Linktree)</a>
 <a href="https://www.linkedin.com/in/ishreyasv" target="_blank" rel="noreferrer">💼 LinkedIn</a>
-<a href="https://github.com/ishreyasv" target="_blank" rel="noreferrer">💻 GitHub</a>
+<a href="https://github.com/Shreyasv423" target="_blank" rel="noreferrer">💻 GitHub</a>
 </div>
 
 <p class="contact-note">Open to internships, collaboration opportunities, and practical AI/security projects.</p>
 
 <div class="mail-actions">
 <a class="mail-link" href="mailto:shreyasv@proton.me">📧 shreyasv@proton.me</a>
-<button class="mail-copy" id="copy-email-btn" type="button" data-email="shreyasv@proton.me">Copy Email</button>
+<button class="mail-copy" hidden id="copy-email-btn" type="button" data-email="shreyasv@proton.me">Copy Email</button>
+<span id="copy-status" class="copy-status" role="status"></span>
 </div>
 </section>
 
@@ -187,14 +194,15 @@ Focused on building real-world systems, AI tools, and secure applications.
 </div>
 </section>
 
+</main>
 <footer>
 <p>© <span id="current-year">2026</span> Shreyas V | Designed and built with precision.</p>
 </footer>
 
 </div>
 
-<button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+<a class="back-to-top" id="back-to-top" href="#main" aria-label="Back to top" hidden>↑</a>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
