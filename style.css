@@ -92,3 +92,11 @@ footer{padding:0 .15rem 1.4rem;color:var(--muted);font-size:.9rem}
 .mail-copy[hidden]{display:none}
 @media(max-width:380px){.top-nav{flex-wrap:nowrap}.top-nav a{padding-inline:0}}
 @media(max-width:290px){.top-nav{flex-wrap:wrap;justify-content:flex-start;column-gap:.65rem}html{scroll-padding-top:10rem}}
+
+.hero-shell{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.58fr);align-items:center;gap:clamp(1.35rem,4vw,3.2rem)}
+.hero-intro{min-width:0}
+.hero-photo{display:block;width:min(100%,280px);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 63%;justify-self:end;border-radius:1rem;border:1px solid #8ba694;background:#375548}
+@media(max-width:730px){
+  .hero-shell{grid-template-columns:minmax(0,1fr)}
+  .hero-photo{justify-self:start;width:min(100%,264px);aspect-ratio:1/1;object-position:50% 62%}
+}
