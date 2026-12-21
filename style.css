@@ -90,3 +90,5 @@ footer{padding:0 .15rem 1.4rem;color:var(--muted);font-size:.9rem}
 @media(max-width:340px){.container,.bar{width:calc(100% - 1.35rem)}}
 
 .mail-copy[hidden]{display:none}
+@media(max-width:380px){.top-nav{flex-wrap:nowrap}.top-nav a{padding-inline:0}}
+@media(max-width:290px){.top-nav{flex-wrap:wrap;justify-content:flex-start;column-gap:.65rem}html{scroll-padding-top:10rem}}
