@@ -42,8 +42,8 @@ h3{font-size:clamp(1.45rem,2.8vw,2.25rem)}
 .hero-heading{grid-area:heading;align-self:end}
 .eyebrow,.project-meta{color:var(--accent);font-weight:740;letter-spacing:.105em;text-transform:uppercase;font-size:.875rem}
 .hero-heading h1{font-size:clamp(3.35rem,8.7vw,7.7rem);line-height:.95;letter-spacing:-.077em;margin:.10em 0 .19em;overflow-wrap:anywhere}
-.portrait-frame{grid-area:portrait;background:var(--image);align-self:center;aspect-ratio:1;overflow:hidden;border-radius:.12rem;box-shadow:clamp(.3rem,1vw,.65rem) clamp(.3rem,1vw,.65rem) 0 0 var(--feature)}
-.hero-photo{display:block;width:100%;height:100%;object-fit:cover}
+.portrait-frame{position:relative;grid-area:portrait;background:var(--image);align-self:center;aspect-ratio:1;overflow:hidden;border-radius:.12rem;box-shadow:clamp(.3rem,1vw,.65rem) clamp(.3rem,1vw,.65rem) 0 0 var(--feature)}
+.hero-photo{display:block;position:absolute;left:-32%;top:-132%;width:168%;height:auto;max-width:none}
 .hero-summary{grid-area:summary;align-self:start}
 .tag{max-width:30rem;font:clamp(1.18rem,2.35vw,1.58rem)/1.38 var(--serif);text-wrap:pretty}
 .status-pill{margin-top:.8rem;color:var(--quiet);font-size:.9rem}
