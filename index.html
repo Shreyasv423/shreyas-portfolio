@@ -7,7 +7,8 @@
 <meta name="description" content="Portfolio of Shreyas V — developer focused on practical systems, AI tools, and secure applications.">
 
 <link rel="stylesheet" href="style.css">
-<meta name="theme-color" content="#0b111b">
+<meta name="theme-color" content="#f5f0e6">
+<script src="theme.js"></script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 
@@ -26,6 +27,7 @@
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
+<button class="theme-switch" type="button" hidden>Dark mode</button>
 </div>
 <div class="reading-progress" aria-hidden="true"></div>
 </header>
@@ -33,29 +35,24 @@
 <div class="container">
 <main id="main">
 
-<div class="hero-shell">
-<div class="hero-intro">
-
-<header>
-<p class="eyebrow">Portfolio / AI / Cybersecurity</p>
-<h1>Shreyas V</h1>
-<p class="tag">Developer at MyUVCE building useful systems, secure applications, and AI-powered tools.</p>
-
-<div class="status-row">
-<a class="primary-link" href="Shreyas_V_resume.pdf" target="_blank" rel="noreferrer">Download Resume</a>
-<span class="status-pill">Available for Internship Opportunities</span>
-</div>
-</header>
-
-<div class="hero-actions">
-<a class="primary-link" href="https://www.linkedin.com/in/ishreyasv" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
-<a class="secondary-link" href="#projects">View Projects</a>
-</div>
-</div>
-<div class="portrait-frame">
-  <img class="hero-photo" src="shreyas-editorial.webp" width="600" height="600" alt="Portrait of Shreyas V" fetchpriority="high">
-</div>
-</div>
+<section class="hero-shell" aria-labelledby="portfolio-title">
+  <div class="hero-heading">
+    <p class="eyebrow">Portfolio / AI / Cybersecurity</p>
+    <h1 id="portfolio-title">Shreyas V</h1>
+  </div>
+  <figure class="portrait-frame">
+    <img class="hero-photo" src="shreyas-editorial.webp" width="600" height="600" alt="Portrait of Shreyas V in a mustard shirt" fetchpriority="high">
+  </figure>
+  <div class="hero-summary">
+    <p class="tag">Developer at MyUVCE building useful systems, secure applications, and AI-powered tools.</p>
+    <p class="status-pill">Available for internship opportunities</p>
+    <div class="hero-actions">
+      <a class="primary-link" href="Shreyas_V_resume.pdf" target="_blank" rel="noreferrer">View résumé</a>
+      <a href="#projects">Projects</a>
+      <a href="https://www.linkedin.com/in/ishreyasv" target="_blank" rel="noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</section>
 
 <section class="panel about" id="about">
 <h2>About Me</h2>
